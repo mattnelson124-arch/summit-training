@@ -14,6 +14,7 @@ Run `python3 -m http.server 8000` in this folder, then visit http://localhost:80
 ## Features / limits
 - Per-set values, completion, previous-week copy and rest timer; no automatic weight changes.
 - 12 dated weeks, weekly completion, walks and ski-weekend adjustment. Wednesday steady-cardio option.
+- Wednesday mobility circuit: nine individually logged hip, ankle and thoracic exercises, with technique notes and rep/time targets. No automatic rest timer for mobility. Existing local storage keys and prior workout logs are unchanged.
 - Progress graphs for weight, waist, 2-mile time and heaviest completed lifting set; optional resting heart rate log.
 - Local browser storage, JSON import/export; no cloud sync or Apple Health integration. Browser data may be cleared or evicted. Timer does not guarantee notification when the phone is locked. Keep backups. The app uses pounds and miles.
 - If pain occurs, stop the movement; barbell bench is not part of the schedule. Warm up before lifting, leave 1–3 reps in reserve. Reduce Monday leg volume after demanding ski weekends if needed.
